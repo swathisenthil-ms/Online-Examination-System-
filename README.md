@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225100054
+# Name: Swathi.S
+# Date: 01/12/2026
 
 
 # AIM:
@@ -38,6 +38,7 @@ Specifying the context and requirements of a system
 → Modeling the basic flow of events in a sina use case.
 
 
+<img width="681" height="581" alt="image" src="https://github.com/user-attachments/assets/28b0c2b0-2f96-413b-8550-3e9ccf0f6030" />
 
 
 
@@ -57,6 +58,7 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="692" height="533" alt="image" src="https://github.com/user-attachments/assets/a6be52fa-5493-4530-a6c1-a7c3618331aa" />
 
 
 # COMMUNICTION DIAGRAM:
@@ -66,6 +68,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
 
+<img width="666" height="478" alt="image" src="https://github.com/user-attachments/assets/3fa24044-afc6-4ad9-accc-d0ceeca86a89" />
 
 
 # PACKAGE DIAGRAM:
@@ -78,6 +81,7 @@ A well-designed package diagram provides numerous benefits to those looking to c
 
 
 
+<img width="687" height="557" alt="image" src="https://github.com/user-attachments/assets/73f4287c-1cda-4ae6-8cf4-b1f844102126" />
 
 
 
@@ -95,6 +99,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
+<img width="607" height="878" alt="image" src="https://github.com/user-attachments/assets/4ae05f49-526e-4529-9225-e44593a0581b" />
 
 
 
@@ -116,6 +121,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
+<img width="710" height="595" alt="image" src="https://github.com/user-attachments/assets/2e8088cd-cb23-4709-87ca-06956d693ab0" />
 
 
 
